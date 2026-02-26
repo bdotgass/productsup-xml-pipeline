@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<FirepondSPCDatabase version="3.0">
+  <controlnode/>
+  <models/>
+  <instances>
+    <class name="CR_StdPumps">
+
+      <instance name="CR_STD_001">
+        <class>
+          <ref name="CR_StdPumps"/>
+        </class>
+        <chartype value="doublebyte"/>
+
+        <attribute name="ID" type="text" value="CR_STD_001"/>
+        <attribute name="ProductLine" type="text" value="CR"/>
+        <attribute name="SupplierID" type="text" value="CR 5-8-3ph"/>
+        <attribute name="Model" type="text" value="CR 5-8-3ph"/>
+
+        <attribute name="Stages" type="text" value="8"/>
+        <attribute name="MechGRP_PumpModel" type="text" value="CR5"/>
+        <attribute name="HP" type="text" value="5.0"/>
+        <attribute name="Frame" type="text" value="143T"/>
+        <attribute name="SealType" type="text" value="Type-A"/>
+
+        <attribute name="Phase" type="text" value="3"/>
+        <attribute name="Voltage" type="text" value="460"/>
+        <attribute name="Weight" type="double" value="120"/>
+        <attribute name="PartNumber" type="text" value="12345678"/>
+        <attribute name="WEG_PN" type="text" value="12345678"/>
+
+        <attribute name="ListPrice" type="double" value="2500"/>
+        <attribute name="Family" type="text" value="CR5"/>
+        <attribute name="Construction" type="text" value="Stainless/Stainless"/>
+        <attribute name="Flanges" type="text" value="ANSI flange"/>
+        <attribute name="FlangeDim" type="text" value="2.0"/>
+
+        <attribute name="FlangeRating" type="text" value="ANSI"/>
+        <attribute name="MtrEnclosure" type="text" value="TEFC"/>
+        <attribute name="Leadtime" type="text" value="2 Weeks"/>
+      </instance>
+
+    </class>
+  </instances>
+</FirepondSPCDatabase>
